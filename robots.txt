@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dust2engineering.github.io/code-index-test/sitemap.xml
